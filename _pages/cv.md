@@ -22,7 +22,7 @@ redirect_from:
           <h3>Tianjin University</h3>
           <p><a href="https://scs.tju.edu.cn/">School of Computer Software</a></p>
           <p>Master's student · 2026–Present</p>
-          <p>Graduate advisor <a href="https://faculty-cn.tju.edu.cn/HAOJIANYE/en/index.htm">Prof. Jianye Hao</a></p>
+          <p>Graduate advisor <a href="https://faculty.tju.edu.cn/156102/zh_CN/index.htm">Prof. Jianye Hao</a></p>
         </div>
       </article>
       <article class="academic-profile__school">
@@ -31,14 +31,14 @@ redirect_from:
           <h3>Shandong University</h3>
           <p><a href="https://www.en.sc.sdu.edu.cn/About.htm">School of Software</a></p>
           <p>Bachelor's degree in Data Science and Big Data Technology · Sep 2022–Jun 2026</p>
-          <p>Undergraduate advisor <a href="https://faculty.sdu.edu.cn/gongyongshun/en/index.htm">Prof. Yongshun Gong</a></p>
+          <p>Undergraduate advisor <a href="https://faculty.sdu.edu.cn/gongyongshun/zh_CN/index.htm">Prof. Yongshun Gong</a></p>
         </div>
       </article>
     </div>
     <dl class="academic-profile__facts" aria-label="Undergraduate academic record">
       <div><dt>Undergraduate GPA</dt><dd>94.27 / 100</dd></div>
       <div><dt>Major rank</dt><dd>1 / 66</dd></div>
-      <div><dt>A-grade courses (90+)</dt><dd>50 / 78</dd></div>
+      <div><dt>A-grade courses (85+)</dt><dd>62</dd></div>
     </dl>
   </section>
 
