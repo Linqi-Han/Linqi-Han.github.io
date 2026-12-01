@@ -22,7 +22,7 @@ redirect_from:
           <h3>Tianjin University</h3>
           <p><a href="https://scs.tju.edu.cn/">School of Computer Software</a></p>
           <p>Master's student · 2026–Present</p>
-          <p>Graduate advisor <a href="https://faculty.tju.edu.cn/156102/zh_CN/index.htm">Prof. Jianye Hao</a></p>
+          <p>Graduate advisor <a href="http://rl.beiyang.ren/">Prof. Jianye Hao</a></p>
         </div>
       </article>
       <article class="academic-profile__school">
@@ -51,10 +51,12 @@ redirect_from:
     <h2 id="honors">Honors &amp; Awards</h2>
     <ul class="academic-profile__awards">
       <li><span>Tianjin University First-Class Academic Scholarship</span><strong>Rank 9 / 154</strong></li>
+      <li><span>Shandong University Outstanding Graduate</span></li>
       <li><span>National Scholarship</span><strong>Rank 2 / 473</strong></li>
       <li><span>Shandong University Outstanding Student Award, First Prize</span><strong>Rank 1 / 66</strong></li>
       <li><span>Shandong University Merit Student</span><strong>Rank 1 / 66</strong></li>
-      <li><span>Shandong University Outstanding Graduate</span></li>
+      <li><span>Shandong University Special Talent Scholarship, First Prize (Entrepreneurial Practice, Aesthetic Literacy)</span></li>
+      <li><span>Shandong University Special Talent Scholarship, Second Prize (Research and Innovation, Physical Literacy)</span></li>
     </ul>
   </section>
 </div>

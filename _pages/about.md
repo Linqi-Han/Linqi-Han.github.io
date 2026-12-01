@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <div class="academic-profile">
-  <p class="academic-profile__lead">Hi, I'm Linqi Han! I'm a first-year master's student in the <a href="https://scs.tju.edu.cn/">School of Computer Software</a> at Tianjin University, advised by <a href="https://faculty.tju.edu.cn/156102/zh_CN/index.htm">Prof. Jianye Hao</a>.</p>
+  <p class="academic-profile__lead">Hi, I'm Linqi Han! I'm a first-year master's student in the <a href="https://scs.tju.edu.cn/">School of Computer Software</a> at Tianjin University, advised by <a href="http://rl.beiyang.ren/">Prof. Jianye Hao</a>.</p>
   <p>I completed my undergraduate studies in the <a href="https://www.en.sc.sdu.edu.cn/About.htm">School of Software</a> at Shandong University, where I worked with <a href="https://faculty.sdu.edu.cn/gongyongshun/zh_CN/index.htm">Prof. Yongshun Gong</a>.</p>
   <p>I'm interested in embodied intelligence, Agentic Robotics, world models, and vision-language-action (VLA) models.</p>
   <p><a class="academic-profile__button" href="{{ '/cv/' | relative_url }}">About me</a></p>
