@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Academic CV"
+title: "About Me"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -10,7 +10,8 @@ redirect_from:
 ---
 
 <div class="academic-profile">
-  <p class="academic-profile__lead"><strong>Linqi Han</strong> <span lang="zh-Hans">韩林琦</span> · First-year master's student at Tianjin University</p>
+  <p class="academic-profile__lead">Hi, I'm <strong>Linqi Han</strong> (<span lang="zh-Hans">韩林琦</span>)! I'm a first-year master's student at Tianjin University.</p>
+  <p>I'm interested in embodied intelligence, Agentic Robotics, world models, and vision-language-action (VLA) models.</p>
 
   <section class="academic-profile__section" aria-labelledby="education">
     <h2 id="education">Education</h2>
@@ -37,7 +38,7 @@ redirect_from:
     <dl class="academic-profile__facts" aria-label="Undergraduate academic record">
       <div><dt>Undergraduate GPA</dt><dd>94.27 / 100</dd></div>
       <div><dt>Major rank</dt><dd>1 / 66</dd></div>
-      <div><dt>Credits earned</dt><dd>194</dd></div>
+      <div><dt>A-grade courses (90+)</dt><dd>50 / 78</dd></div>
     </dl>
   </section>
 
@@ -49,72 +50,11 @@ redirect_from:
   <section class="academic-profile__section" aria-labelledby="honors">
     <h2 id="honors">Honors &amp; Awards</h2>
     <ul class="academic-profile__awards">
-      <li><span>First-Class Graduate Scholarship</span><strong>Rank 9 / 154</strong></li>
+      <li><span>Tianjin University First-Class Academic Scholarship</span><strong>Rank 9 / 154</strong></li>
       <li><span>National Scholarship <small>Dec 2024</small></span><strong>Rank 2 / 473</strong></li>
-      <li><span>Shandong University Outstanding Student Award, First Prize <small>Nov 2023, Nov 2024</small></span></li>
-      <li><span>Shandong University Merit Student <small>Nov 2023, Nov 2024</small></span></li>
-      <li><span>Chinese Mathematics Competition for College Students (16th), National Second Prize <small>Dec 2024</small></span></li>
-      <li><span>Lanqiao Cup, Software Division, Shandong Regional First Prize <small>Apr 2024, May 2025</small></span></li>
-      <li><span>China Undergraduate Mathematical Contest in Modeling, Shandong Regional First Prize <small>Nov 2023, Nov 2024</small></span></li>
-      <li><span>National University Student Intelligent Car Race, East China Regional Second Prize <small>Aug 2025</small></span></li>
+      <li><span>Shandong University Outstanding Student Award, First Prize <small>Nov 2023, Nov 2024</small></span><strong>Rank 1 / 66</strong></li>
+      <li><span>Shandong University Merit Student <small>Nov 2023, Nov 2024</small></span><strong>Rank 1 / 66</strong></li>
+      <li><span>Shandong University Outstanding Graduate</span></li>
     </ul>
-  </section>
-
-  <section class="academic-profile__section" aria-labelledby="coursework">
-    <h2 id="coursework">Selected Undergraduate Coursework</h2>
-    <dl class="academic-profile__courses" aria-label="Course grades out of 100">
-      <div><dt>Probability and Statistics</dt><dd>100</dd></div>
-      <div><dt>Linear Algebra</dt><dd>100</dd></div>
-      <div><dt>Data Structures</dt><dd>100</dd></div>
-      <div><dt>Principles and Techniques of Compilers</dt><dd>99</dd></div>
-      <div><dt>Non-Relational Databases</dt><dd>99</dd></div>
-      <div><dt>Information Retrieval</dt><dd>99</dd></div>
-      <div><dt>Foundations of Machine Learning</dt><dd>98</dd></div>
-      <div><dt>Computer Organization and Architecture</dt><dd>98</dd></div>
-      <div><dt>Advanced Mathematics II</dt><dd>98</dd></div>
-      <div><dt>Database Systems</dt><dd>97</dd></div>
-      <div><dt>Advanced Programming</dt><dd>97</dd></div>
-      <div><dt>Discrete Mathematics II</dt><dd>97</dd></div>
-      <div><dt>Numerical Computing</dt><dd>97</dd></div>
-      <div><dt>Deep Learning and Applications</dt><dd>96</dd></div>
-    </dl>
-    <p class="academic-profile__secondary">English proficiency · CET-4 578 · CET-6 479</p>
-  </section>
-
-  <section class="academic-profile__section" aria-labelledby="research-experience">
-    <h2 id="research-experience">Research Experience</h2>
-    <div class="academic-profile__entries">
-      <article>
-        <h3>Embodied-R1.5</h3>
-        <p class="academic-profile__secondary">Embodied foundation models · 2026</p>
-        <p>Contributed to model evaluation and to building and cleaning the training data for a unified model for embodied reasoning.</p>
-      </article>
-      <article>
-        <h3>Machine Learning and Data Mining Lab, Shandong University</h3>
-        <p class="academic-profile__secondary">Undergraduate research assistant · Started Sep 2024</p>
-        <p>Worked on tokenization for irregular multivariate time-series forecasting. Reproduced baselines, debugged models, prepared figures, contributed to the manuscript, and maintained the code repository.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="academic-profile__section" aria-labelledby="projects">
-    <h2 id="projects">Selected Engineering Projects</h2>
-    <div class="academic-profile__entries">
-      <article>
-        <h3>LLM-Assisted Video Meeting Platform</h3>
-        <p class="academic-profile__secondary">Mar–Jun 2025</p>
-        <p>Built a streaming meeting assistant with LangChain and DeepSeek-R1, added document retrieval using Milvus, and developed tools for meeting plans, summaries, and location-based attendance.</p>
-      </article>
-      <article>
-        <h3>Face Recognition System</h3>
-        <p class="academic-profile__secondary">Oct–Nov 2024</p>
-        <p>Built a face verification pipeline with MTCNN and InceptionResnetV1 and integrated it into a Flask and Vue application with MongoDB-backed embedding storage.</p>
-      </article>
-      <article>
-        <h3>E-Commerce Knowledge Graph</h3>
-        <p class="academic-profile__secondary">Jul–Sep 2024</p>
-        <p>Built a Neo4j graph to explore product and customer relationships and fine-tuned BERT for review sentiment analysis.</p>
-      </article>
-    </div>
   </section>
 </div>
