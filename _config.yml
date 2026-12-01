@@ -11,8 +11,8 @@ locale                   : "en-CN"
 site_theme               : "default" # Currently available options are "default", "air"
 title                    : "Linqi Han"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Linqi Han"
+description              : &description "Linqi Han's academic website"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://Linqi-Han.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,13 +24,13 @@ repository               : "Linqi-Han/Linqi-Han.github.io"
 author:
   # Biographic information
   avatar           : "Linqi-Han.jpg"
-  name             : "Linqi Han(韩林琦)"
+  name             : "Linqi Han (韩林琦)"
   pronouns         : # example: "she/her"  
-  bio              : "An undergraduate student in Shandong University"
-  location         : "Jinan, China"
-  employer         : "Shandong University"
+  bio              : "First-year graduate student at Tianjin University"
+  location         : "Tianjin, China"
+  employer         : "Tianjin University"
   uri              : # URL
-  email            : "202200111062@mail.sdu.edu.cn" 
+  email            : "linqihan@tju.edu.cn"
 
   # # Academic websites
   # academia         : # URL
