@@ -30,7 +30,7 @@ redirect_from:
         <div>
           <h3>Shandong University</h3>
           <p><a href="https://www.en.sc.sdu.edu.cn/About.htm">School of Software</a></p>
-          <p>Bachelor's degree in Data Science and Big Data Technology · Sep 2022–Jun 2026</p>
+          <p>Bachelor's degree with honors (Top 5%) · Sep 2022–Jun 2026</p>
           <p>Undergraduate advisor <a href="https://faculty.sdu.edu.cn/gongyongshun/zh_CN/index.htm">Prof. Yongshun Gong</a></p>
         </div>
       </article>
@@ -38,7 +38,7 @@ redirect_from:
     <dl class="academic-profile__facts" aria-label="Undergraduate academic record">
       <div><dt>Undergraduate GPA</dt><dd>94.27 / 100</dd></div>
       <div><dt>Major rank</dt><dd>1 / 66</dd></div>
-      <div><dt>A-grade courses (85+)</dt><dd>62</dd></div>
+      <div><dt>A-grade courses</dt><dd>62</dd></div>
     </dl>
   </section>
 
@@ -51,9 +51,9 @@ redirect_from:
     <h2 id="honors">Honors &amp; Awards</h2>
     <ul class="academic-profile__awards">
       <li><span>Tianjin University First-Class Academic Scholarship</span><strong>Rank 9 / 154</strong></li>
-      <li><span>National Scholarship <small>Dec 2024</small></span><strong>Rank 2 / 473</strong></li>
-      <li><span>Shandong University Outstanding Student Award, First Prize <small>Nov 2023, Nov 2024</small></span><strong>Rank 1 / 66</strong></li>
-      <li><span>Shandong University Merit Student <small>Nov 2023, Nov 2024</small></span><strong>Rank 1 / 66</strong></li>
+      <li><span>National Scholarship</span><strong>Rank 2 / 473</strong></li>
+      <li><span>Shandong University Outstanding Student Award, First Prize</span><strong>Rank 1 / 66</strong></li>
+      <li><span>Shandong University Merit Student</span><strong>Rank 1 / 66</strong></li>
       <li><span>Shandong University Outstanding Graduate</span></li>
     </ul>
   </section>
