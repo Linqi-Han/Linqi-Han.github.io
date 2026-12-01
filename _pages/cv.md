@@ -10,8 +10,8 @@ redirect_from:
 ---
 
 <div class="academic-profile">
-  <p class="academic-profile__lead">Hi, I'm <strong>Linqi Han</strong> (<span lang="zh-Hans">韩林琦</span>)! I'm a first-year master's student at Tianjin University.</p>
-  <p>I'm interested in embodied intelligence, Agentic Robotics, world models, and vision-language-action (VLA) models.</p>
+  <p class="academic-profile__lead">Hi, I'm <strong>Linqi Han</strong> (<span lang="zh-Hans">韩林琦</span>)! I'm a first-year master's student at Tianjin University and a member of the Deep Reinforcement Learning Lab.</p>
+  <p>I'm interested in embodied intelligence, Agentic Robotics, world models, and vision-language-action (VLA) models. You can reach me at <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>.</p>
 
   <section class="academic-profile__section" aria-labelledby="education">
     <h2 id="education">Education</h2>
@@ -55,8 +55,17 @@ redirect_from:
       <li><span>National Scholarship</span><strong>Rank 2 / 473</strong></li>
       <li><span>Shandong University Outstanding Student Award, First Prize</span><strong>Rank 1 / 66</strong></li>
       <li><span>Shandong University Merit Student</span><strong>Rank 1 / 66</strong></li>
-      <li><span>Shandong University Special Talent Scholarship, First Prize (Entrepreneurial Practice, Aesthetic Literacy)</span></li>
-      <li><span>Shandong University Special Talent Scholarship, Second Prize (Research and Innovation, Physical Literacy)</span></li>
+      <li>
+        <div>
+          <span>Shandong University Special Talent Scholarship (4 categories)</span>
+          <ul class="academic-profile__award-categories">
+            <li>Entrepreneurial Practice · <strong>First Prize</strong></li>
+            <li>Aesthetic Literacy · <strong>First Prize</strong></li>
+            <li>Research and Innovation · <strong>Second Prize</strong></li>
+            <li>Physical Literacy · <strong>Second Prize</strong></li>
+          </ul>
+        </div>
+      </li>
     </ul>
   </section>
 </div>

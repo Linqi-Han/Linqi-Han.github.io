@@ -175,7 +175,7 @@
   color: var(--profile-accent);
 }
 
-.academic-profile .academic-profile__awards li {
+.academic-profile .academic-profile__awards > li {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -183,6 +183,11 @@
   margin: 0;
   padding: 0.45em 0;
   border-bottom: 1px solid var(--profile-border);
+}
+
+.academic-profile .academic-profile__award-categories {
+  margin: 0.25em 0 0;
+  padding-inline-start: 1.2em;
 }
 
 .academic-profile__awards strong {
