@@ -57,12 +57,12 @@ redirect_from:
       <li><span>Shandong University Merit Student</span><strong>Rank 1 / 66</strong></li>
       <li>
         <div>
-          <span>Shandong University Special Talent Scholarship (4 categories)</span>
+          <span>Shandong University Special Talent Scholarship (received in all four categories)</span>
           <ul class="academic-profile__award-categories">
-            <li>Entrepreneurial Practice · <strong>First Prize</strong></li>
-            <li>Aesthetic Literacy · <strong>First Prize</strong></li>
-            <li>Research and Innovation · <strong>Second Prize</strong></li>
-            <li>Physical Literacy · <strong>Second Prize</strong></li>
+            <li>Research and Innovation</li>
+            <li>Entrepreneurial Practice</li>
+            <li>Physical Literacy</li>
+            <li>Aesthetic Literacy</li>
           </ul>
         </div>
       </li>
